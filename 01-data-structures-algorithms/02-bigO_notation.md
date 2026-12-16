@@ -21,7 +21,15 @@
 Complete the `find_max` function. It should take a list of numbers and return the largest value in the list.
 
 ```python
-# TODO: Paste your find_max solution here
+def find_minimum(nums: list[int]) -> float | None:
+    minimum = float("inf")
+    if not nums:
+        return None
+    else:
+        for num in nums:
+            if num < minimum:
+                minimum = num
+        return minimum
 ```
 
 ---
