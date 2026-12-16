@@ -1,0 +1,13 @@
+Estoy estudiando el tema [NOMBRE DEL TEMA, ej. Binary Search / Big-O / Stacks] en Boot.dev con Python.
+
+Con base en las fuentes de este cuaderno, ayúdame a consolidarlo con esta estructura:
+
+Resumen mental en 5 líneas: La idea central en lenguaje claro y directo.
+
+Cruce de fuentes: Qué aporta Grokking Algorithms (intuición visual/rápida) y qué aporta Jay Wengrow (profundidad y por qué funciona) sobre este tema.
+
+Complejidad (Big-O): Tiempo y espacio en mejor, promedio y peor caso, explicando brevemente la razón de cada uno.
+
+Casos borde y errores clásicos: En qué suele equivocarse alguien al implementarlo.
+
+Mini-reto de comprobación: Dame un problema corto o una pregunta trampa para responder yo antes de pasar al siguiente tema.
